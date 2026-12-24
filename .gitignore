@@ -1,0 +1,53 @@
+# Environment files
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Credentials & secret key JSON files
+**/serviceAccountKey.json
+serviceAccountKey.json
+*serviceAccount*.json
+**/*-firebase-adminsdk-*.json
+**/credentials.json
+**/client_secret*.json
+*.pem
+*.key
+
+# Dependencies
+**/node_modules/
+node_modules/
+
+# Build outputs
+frontend/dist/
+frontend/build/
+dist/
+dist-ssr/
+build/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.sw?
+
+# Stray temp / test artifacts
+203821ab-*
+*.tmp
+*.temp
